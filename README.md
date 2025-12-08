@@ -2,7 +2,7 @@
   
 
 
-### Hi there 👋👋👋
+### 백엔드 공부 중인 풀스택 개발자입니다.
 
   <a href="https://solved.ac/profile/dabinchi38">
     <img src="http://mazassumnida.wtf/api/mini/generate_badge?boj=dabinchi38" alt="Solved.ac Profile" />
