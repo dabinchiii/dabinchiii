@@ -1,94 +1,67 @@
 <div align="center">
 
-<!-- <a href="https://solved.ac/profile/dabinchi38">
-    <img src="http://mazassumnida.wtf/api/mini/generate_badge?boj=dabinchi38" alt="Solved.ac Profile" />
-  </a> -->
-<a href="https://solved.ac/profile/dabinchi38">
-    <img src="http://mazassumnida.wtf/api/generate_badge?boj=dabinchi38" alt="Solved.ac Profile" />
+## 안녕하세요, 이다빈입니다 👋
+
+<a href="mailto:dabinchi388@naver.com"><img src="https://img.shields.io/badge/Email-dabinchi388@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white"/></a>
+
+</div>
+
+<br/>
+
+## ⭐ Featured Project — Fitcoin
+
+<p>
+  <a href="https://github.com/dabinchiii/FitCoin">
+    <img src="https://img.shields.io/badge/GitHub_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-<!-- <hr /> -->
+  <a href="https://dabinchiii.github.io/dabinchiii/bitmask-streak-portfolio.html">
+    <img src="https://img.shields.io/badge/📄_Portfolio-2F6FEB?style=for-the-badge"/>
+  </a>
+</p>
 
-<!-- ## 🏫 Education
+<br/>
 
-| 과정                                   | 기관                  | 기간              |
-| -------------------------------------- | --------------------- | ----------------- |
-| 카카오테크캠퍼스 1기 (프론트엔드 트랙) | 카카오테크캠퍼스      | 2023.04 ~ 2023.11 |
-| 삼성청년AI/SW아카데미(SSAFY) 14기      | 삼성 청년 SW 아카데미 | 2025.07 ~         |
+## 🚀 Projects
 
-<hr/> -->
+| 프로젝트 | 설명 | 역할 | 기술 |
+| --- | --- | --- | --- |
+| **Fitcoin** <br/><sub>2026.02 – 2026.03</sub> | 포인트 적립·사용 앱테크 서비스 | Backend · DB 설계 · CI/CD | `Spring Boot` `PostgreSQL` `Redis` `Docker` `Jenkins` |
+| **CosDoc** <br/><sub>2026.01 – 2026.02</sub> | AI 기반 실시간 화상회의 플랫폼 (실시간 번역 · 채팅 · 회의 요약) | Frontend · 실시간 통신 구현 | `React` `LiveKit` `STOMP` `AWS EC2` |
+| **링크나무** <br/><sub>2023.07 – 2023.11</sub> | 다양한 출처의 링크를 한곳에서 관리하는 서비스 | Frontend · 인증/상태 관리 | `React` `Redux` |
+
+<br/>
 
 ## 🛠 Tech Stack
 
-**Frontend**
+| | |
+| --- | --- |
+| **Backend** | <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/> <img src="https://img.shields.io/badge/JPA-6DB33F?style=flat-square&logo=spring&logoColor=white"/> |
+| **Database** | <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white"/> |
+| **Infra** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/> |
+| **Frontend** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> |
 
-<div>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/typescript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/react-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black"/>
-    <br />
-  <img src="https://img.shields.io/badge/next.js-000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/tailwindcss-06B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-  <!-- <img src="https://img.shields.io/badge/storybook-FF4785.svg?style=for-the-badge&logo=storybook&logoColor=white"/> -->
-</div>
+<br/>
 
-**Backend**
+## 🏆 Awards
 
-<div>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/spring-6DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
-  <img src="https://img.shields.io/badge/spring_boot-6DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <br />
-  <img src="https://img.shields.io/badge/spring_security-6DB33F.svg?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JPA-6DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
-  <!-- <img src="https://img.shields.io/badge/spring_ai-6DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/> -->
-</div>
+- **최우수상 (학년 1위)** · 경기대 컴퓨터공학부 프로그래밍 경진대회 <sub>2019.11</sub>
+- **우수상 (학년 2위)** · 경기대 컴퓨터공학부 프로그래밍 경진대회 <sub>2018.11</sub>
+- **우수상** · 부산대 제4회 창의융합 소프트웨어 해커톤 <sub>2021.09</sub>
 
-**Database**
+## 🏫 Education
 
-<div>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/redis-FF4438.svg?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/postgresql-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pgvector-4169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</div>
+- **삼성 청년 SW·AI 아카데미 (SSAFY) 14기** · 우수 수료 (상위 30%) · SW역량테스트 B형 취득 <sub>2025.07 – 2026.06</sub>
+- **카카오테크캠퍼스 1기** · 프론트엔드 트랙 <sub>2023.04 – 2023.11</sub>
+- **부산대학교** 정보컴퓨터공학전공 졸업 <sub>2024.02</sub>
 
-**Infra**
+## 📜 Certifications
 
-<div>
-  <img src="https://img.shields.io/badge/docker-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ubuntu-E95420.svg?style=for-the-badge&logo=ubuntu&logoColor=white"/>
-  <img src="https://img.shields.io/badge/nginx-009639.svg?style=for-the-badge&logo=nginx&logoColor=white"/>
-   <img src="https://img.shields.io/badge/jenkins-D24939.svg?style=for-the-badge&logo=jenkins&logoColor=white"/>
-  <br />
-  <img src="https://img.shields.io/badge/aws_ec2-FF9900.svg?style=for-the-badge&logo=amazonec2&logoColor=white"/>
-  <img src="https://img.shields.io/badge/aws_s3-569A31.svg?style=for-the-badge&logo=amazons3&logoColor=white"/>
-  <!-- <img src="https://img.shields.io/badge/cloudfront-FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white"/> -->
-  <!-- <br /> 
-  <img src="https://img.shields.io/badge/grafana-F46800.svg?style=for-the-badge&logo=grafana&logoColor=white"/>
-  <img src="https://img.shields.io/badge/loki-F5A800.svg?style=for-the-badge&logo=grafana&logoColor=white"/>
-  <img src="https://img.shields.io/badge/prometheus-E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white"/> -->
-</div>
+`AWS Solutions Architect – Associate` `정보처리기사` `SQLD` `TOEIC 930` `TOEIC Speaking IH`
 
-**AI**
+<br/>
 
-<div>
-  <img src="https://img.shields.io/badge/huggingface-FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/ollama-000000.svg?style=for-the-badge&logo=ollama&logoColor=white"/>
-</div>
+## 🧩 Problem Solving
 
-**Other**
-
-<div>
-  <img src="https://img.shields.io/badge/python-3670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54"/>
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-</div>
-
-
-<!-- ## 🚀 Projects
-
-| 프로젝트   | 설명       | 기술 스택             | 링크                    |
-| ---------- | ---------- | --------------------- | ----------------------- |
-| 프로젝트명 | 한 줄 설명 | `React` `Spring Boot` | [GitHub](#) · [Demo](#) |
-| 프로젝트명 | 한 줄 설명 | `Next.js` `Java`      | [GitHub](#)             |
-
-<hr/> -->
+<a href="https://solved.ac/profile/dabinchi38">
+  <img src="http://mazassumnida.wtf/api/generate_badge?boj=dabinchi38" alt="Solved.ac Profile" />
+</a>
